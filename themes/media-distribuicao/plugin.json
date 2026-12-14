@@ -1,0 +1,12 @@
+{
+  "name": "media-distribuicao",
+  "displayName": "Mídia — Distribuição & Redes",
+  "version": "1.0.0",
+  "disabled": true,
+  "description": "Otimização para YouTube, Instagram, TikTok e Shorts (CTR, thumbnails, capítulos, grade 9-posts e legendas nativas) com gate obrigatório de aprovação.",
+  "suggestedPrompts": [
+    "Validar vídeo 9:16 para TikTok, Reels e Shorts e preparar legendas nativas",
+    "Otimizar título, thumbnail (<3 palavras) e capítulos de um vídeo no YouTube",
+    "Planejar mix 1/3 e grade de 9 posts para Instagram"
+  ]
+}

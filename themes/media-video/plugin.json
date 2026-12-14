@@ -1,0 +1,12 @@
+{
+  "name": "media-video",
+  "displayName": "Mídia — Produção de Vídeo",
+  "version": "1.0.0",
+  "disabled": true,
+  "description": "Animações em código (Lemo-Opuscar 99 estilos, Manim), direção narrativa/storyboard, linguagem de câmera e vídeos verticais 9:16 (FFmpeg/Remotion).",
+  "suggestedPrompts": [
+    "Consolidar entradas de Radar_Reels_Padroes e extrair a receita de edição",
+    "Criar animação explicativa em código com o video-director no estilo blueprint",
+    "Montar storyboard e roteiro 9:16 com gancho nos primeiros 3 segundos"
+  ]
+}
