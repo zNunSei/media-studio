@@ -20,7 +20,7 @@ cd C:\Agentes\agent-toolkit
 powershell -ExecutionPolicy Bypass -File .\setup.ps1
 ```
 
-O `setup.ps1` registra automaticamente cada subplugin de `plugins/media-studio/themes/` em `~/.gemini/config/plugins.json` com `"disabled": true` por padrão para ativação manual na UI do Antigravity.
+O `setup.ps1` registra `plugins/media-studio/themes/` em `~/.gemini/config/plugins.json`; a ativação ou desativação por sessão ocorre na UI do Antigravity (salva em `~/.gemini/config/config.json`).
 
 ### Uso independente
 
