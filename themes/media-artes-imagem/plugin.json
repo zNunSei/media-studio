@@ -3,6 +3,7 @@
   "displayName": "Mídia — Artes, Prompts & Marca",
   "version": "1.0.0",
   "disabled": true,
+  "logo": "assets/logo.svg",
   "description": "Criação de artes visuais, engenharia de prompts fotográficos (anti-viés e física realista), carrosséis de 6 slides, remoção de fundo (rembg/PhotoCraft) e consistência de marca.",
   "suggestedPrompts": [
     "Criar prompt fotográfico detalhado para gerar arte com o subagente image-generator",

@@ -3,6 +3,7 @@
   "displayName": "Mídia — Produção de Vídeo",
   "version": "1.0.0",
   "disabled": true,
+  "logo": "assets/logo.svg",
   "description": "Animações em código (Lemo-Opuscar 99 estilos, Manim), direção narrativa/storyboard, linguagem de câmera e vídeos verticais 9:16 (FFmpeg/Remotion).",
   "suggestedPrompts": [
     "Consolidar entradas de Radar_Reels_Padroes e extrair a receita de edição",

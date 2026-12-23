@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Media Distribuicao plugin logo">
+  <rect x="12" y="12" width="104" height="104" rx="22" fill="#181a1f" stroke="#c8cdd6" stroke-width="2.5"/>
+  <!-- Signal arcs -->
+  <path d="M40 44 A30 30 0 0 0 40 84" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+  <path d="M88 44 A30 30 0 0 1 88 84" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+  <path d="M31 35 A42 42 0 0 0 31 93" fill="none" stroke="#0891b2" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M97 35 A42 42 0 0 1 97 93" fill="none" stroke="#0891b2" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Central broadcast play badge -->
+  <circle cx="64" cy="64" r="18" fill="#06b6d4" stroke="#ecfeff" stroke-width="2.4"/>
+  <polygon points="59,55 74,64 59,73" fill="#181a1f"/>
+  <!-- Top & bottom channel dots -->
+  <circle cx="64" cy="28" r="4.5" fill="#f43f5e"/>
+  <circle cx="64" cy="100" r="4.5" fill="#a855f7"/>
+</svg>

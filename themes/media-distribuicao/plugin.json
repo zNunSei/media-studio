@@ -3,6 +3,7 @@
   "displayName": "Mídia — Distribuição & Redes",
   "version": "1.0.0",
   "disabled": true,
+  "logo": "assets/logo.svg",
   "description": "Otimização para YouTube, Instagram, TikTok e Shorts (CTR, thumbnails, capítulos, grade 9-posts e legendas nativas) com gate obrigatório de aprovação.",
   "suggestedPrompts": [
     "Validar vídeo 9:16 para TikTok, Reels e Shorts e preparar legendas nativas",

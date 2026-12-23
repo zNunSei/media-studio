@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Media Artes Imagem plugin logo">
+  <rect x="12" y="12" width="104" height="104" rx="22" fill="#181a1f" stroke="#c8cdd6" stroke-width="2.5"/>
+  <!-- Art frame -->
+  <rect x="26" y="28" width="76" height="72" rx="10" fill="#1f1630" stroke="#c084fc" stroke-width="2.6"/>
+  <!-- Camera lens ring -->
+  <circle cx="64" cy="64" r="24" fill="#3b0764" stroke="#e879f9" stroke-width="3"/>
+  <circle cx="64" cy="64" r="14" fill="#181a1f" stroke="#f0abfc" stroke-width="2"/>
+  <!-- 4-point creative spark inside lens -->
+  <path d="M64 49 L67.5 60.5 L79 64 L67.5 67.5 L64 79 L60.5 67.5 L49 64 L60.5 60.5 Z" fill="#f8fafc"/>
+  <!-- Corner color swatches -->
+  <circle cx="37" cy="39" r="3.5" fill="#f43f5e"/>
+  <circle cx="91" cy="89" r="3.5" fill="#38bdf8"/>
+</svg>
